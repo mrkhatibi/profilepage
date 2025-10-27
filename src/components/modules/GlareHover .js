@@ -16,7 +16,7 @@ const GlareHover = ({
   className = '',
   style = {}
 }) => {
-  // تبدیل Hex به RGBA
+ 
   const hex = glareColor.replace('#', '');
   let rgba = glareColor;
   if (/^[\dA-Fa-f]{6}$/.test(hex)) {
